@@ -1,0 +1,32 @@
+name: Feature request
+description: A card, a pool, a mining OS or an option you want the miner to support.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you want
+      description: What should the miner do, and where (card, coin, pool, platform)?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: What you do today without it.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options:
+        - Cards
+        - Coins and pools
+        - Mining OS (HiveOS, mmpOS)
+        - Windows
+        - Linux
+        - Docker
+        - API and monitoring
+        - Overclocking
+        - Other

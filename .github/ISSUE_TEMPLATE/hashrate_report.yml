@@ -1,0 +1,84 @@
+name: Hashrate report
+description: Share what your card makes, or tell us it makes less than the tables say.
+title: "[Hashrate] "
+labels: ["hashrate"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every report helps us fill the hashrate tables, especially for cards we have not measured yet.
+        Give the miner about 10 minutes to settle before you read the numbers.
+  - type: input
+    id: version
+    attributes:
+      label: Miner version
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: Card
+      description: Model and, if you know it, the vendor and memory size.
+      placeholder: "RTX 5080, 16 GB"
+    validations:
+      required: true
+  - type: dropdown
+    id: coin
+    attributes:
+      label: Coin
+      options:
+        - Pearl
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Settings
+      options:
+        - Tuned (power, core, memory set by me)
+        - No tuning (stock clocks, power limit only)
+        - --oc auto
+    validations:
+      required: true
+  - type: input
+    id: hashrate
+    attributes:
+      label: Hashrate
+      description: As the miner shows it after it settles.
+      placeholder: "238 TH/s"
+    validations:
+      required: true
+  - type: input
+    id: power
+    attributes:
+      label: Power
+      placeholder: "200 W"
+    validations:
+      required: true
+  - type: input
+    id: clocks
+    attributes:
+      label: Power limit, core offset, locked core, memory clock
+      placeholder: "--pl 200 --core-offset 400 --lock-core 2730 --lock-mem 810"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Linux
+        - Windows
+        - HiveOS
+        - mmpOS
+        - Docker
+        - Other
+  - type: input
+    id: driver
+    attributes:
+      label: Driver version
+      placeholder: "580.95"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Temperatures, riser, a rented card, a screenshot of the miner's summary line.

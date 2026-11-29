@@ -21,63 +21,76 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 
 <!--hashrate:start-->
 <table>
-<tr><th colspan="7" align="left">RTX 5090</th></tr>
-<tr><th colspan="5">Tuned</th><th colspan="2">No tuning (for rent)</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>TH/s</th><th>Power</th></tr>
-<tr><td>Max</td><td align="right"><b>507</b></td><td align="right">575 W</td><td align="right">+300</td><td align="right">7001</td><td align="right"><b>402</b></td><td align="right">400 W</td></tr>
-<tr><td>Balanced</td><td align="right"><b>463</b></td><td align="right">400 W</td><td align="right">+300</td><td align="right">7001</td><td align="right"><b>462</b></td><td align="right">500 W</td></tr>
-<tr><td>Eco</td><td align="right"><b>275</b></td><td align="right">200 W</td><td align="right">+300 @1560</td><td align="right">7001</td><td align="right"><b>481</b></td><td align="right">575 W</td></tr>
+<tr><th colspan="6" align="left">RTX 5090 · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>PL</th><th>Core</th><th>Mem</th></tr>
+<tr><td>Max</td><td align="right"><b>507</b></td><td align="right">522 W</td><td align="right">575 W</td><td align="right">+300</td><td align="right">7001</td></tr>
+<tr><td>Balanced</td><td align="right"><b>463</b></td><td align="right">400 W</td><td align="right">400 W</td><td align="right">+300</td><td align="right">7001</td></tr>
+<tr><td>Eco</td><td align="right"><b>275</b></td><td align="right">200 W</td><td align="right">400 W</td><td align="right">+300 @1560</td><td align="right">7001</td></tr>
 </table>
 
 <table>
-<tr><th colspan="7" align="left">RTX 5080</th></tr>
-<tr><th colspan="5">Tuned</th><th colspan="2">No tuning (for rent)</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>TH/s</th><th>Power</th></tr>
-<tr><td>Max</td><td align="right"><b>279</b></td><td align="right">350 W</td><td align="right">+400 @3270</td><td align="right">7001</td><td align="right"><b>226</b></td><td align="right">250 W</td></tr>
-<tr><td>Balanced</td><td align="right"><b>238</b></td><td align="right">200 W</td><td align="right">+400 @2730</td><td align="right">810</td><td align="right"><b>236</b></td><td align="right">285 W</td></tr>
-<tr><td>Eco</td><td align="right"><b>196</b></td><td align="right">150 W</td><td align="right">+400 @2250</td><td align="right">810</td><td align="right"><b>240</b></td><td align="right">350 W</td></tr>
+<tr><th colspan="6" align="left">RTX 5080 · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>PL</th><th>Core</th><th>Mem</th></tr>
+<tr><td>Max</td><td align="right"><b>279</b></td><td align="right">333 W</td><td align="right">350 W</td><td align="right">+400 @3270</td><td align="right">7001</td></tr>
+<tr><td>Balanced</td><td align="right"><b>238</b></td><td align="right">197 W</td><td align="right">200 W</td><td align="right">+400 @2730</td><td align="right">810</td></tr>
+<tr><td>Eco</td><td align="right"><b>196</b></td><td align="right">141 W</td><td align="right">150 W</td><td align="right">+400 @2250</td><td align="right">810</td></tr>
 </table>
 
 <table>
-<tr><th colspan="7" align="left">RTX 5070 Ti</th></tr>
-<tr><th colspan="5">Tuned</th><th colspan="2">No tuning (for rent)</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>TH/s</th><th>Power</th></tr>
-<tr><td>Max</td><td align="right"><b>227</b></td><td align="right">300 W</td><td align="right">+400</td><td align="right">7001</td><td align="right"><b>197</b></td><td align="right">250 W</td></tr>
-<tr><td>Balanced</td><td align="right"><b>202</b></td><td align="right">200 W</td><td align="right">+400 @2775</td><td align="right">810</td><td align="right"><b>202</b></td><td align="right">270 W</td></tr>
-<tr><td>Eco</td><td align="right"><b>182</b></td><td align="right">150 W</td><td align="right">+400 @2505</td><td align="right">810</td><td align="right"><b>203</b></td><td align="right">300 W</td></tr>
+<tr><th colspan="6" align="left">RTX 5070 Ti · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>PL</th><th>Core</th><th>Mem</th></tr>
+<tr><td>Max</td><td align="right"><b>227</b></td><td align="right">290 W</td><td align="right">300 W</td><td align="right">+400</td><td align="right">7001</td></tr>
+<tr><td>Balanced</td><td align="right"><b>202</b></td><td align="right">197 W</td><td align="right">250 W</td><td align="right">+400 @2775</td><td align="right">810</td></tr>
+<tr><td>Eco</td><td align="right"><b>182</b></td><td align="right">145 W</td><td align="right">250 W</td><td align="right">+400 @2505</td><td align="right">810</td></tr>
 </table>
 
 <table>
-<tr><th colspan="7" align="left">RTX 5060 Ti</th></tr>
-<tr><th colspan="5">Tuned</th><th colspan="2">No tuning (for rent)</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>TH/s</th><th>Power</th></tr>
-<tr><td>Max</td><td align="right"><b>119</b></td><td align="right">180 W</td><td align="right">+400</td><td align="right">stock</td><td align="right"><b>105</b></td><td align="right">180 W</td></tr>
-<tr><td>Balanced</td><td align="right"><b>113</b></td><td align="right">140 W</td><td align="right">+400 @3030</td><td align="right">810</td><td></td><td></td></tr>
-<tr><td>Eco</td><td align="right"><b>102</b></td><td align="right">100 W</td><td align="right">+400 @2730</td><td align="right">810</td><td></td><td></td></tr>
+<tr><th colspan="6" align="left">RTX 5060 Ti · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>PL</th><th>Core</th><th>Mem</th></tr>
+<tr><td>Max</td><td align="right"><b>119</b></td><td align="right">180 W</td><td align="right">180 W</td><td align="right">+400</td><td align="right">stock</td></tr>
+<tr><td>Balanced</td><td align="right"><b>113</b></td><td align="right">139 W</td><td align="right">180 W</td><td align="right">+400 @3030</td><td align="right">810</td></tr>
+<tr><td>Eco</td><td align="right"><b>102</b></td><td align="right">98 W</td><td align="right">180 W</td><td align="right">+400 @2730</td><td align="right">810</td></tr>
 </table>
 
 <table>
-<tr><th colspan="7" align="left">RTX PRO 6000</th></tr>
-<tr><th colspan="5">Tuned</th><th colspan="2">No tuning (for rent)</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>TH/s</th><th>Power</th></tr>
-<tr><td>Max</td><td align="right"><b>571</b></td><td align="right">575 W</td><td align="right">+500 @≤3045</td><td align="right">810</td><td align="right"><b>453</b></td><td align="right">420 W</td></tr>
-<tr><td>Balanced</td><td align="right"><b>562</b></td><td align="right">550 W</td><td align="right">+500 @≤2970</td><td align="right">810</td><td></td><td></td></tr>
-<tr><td>Eco</td><td align="right"><b>252</b></td><td align="right">200 W</td><td align="right">+400 @1305</td><td align="right">810</td><td></td><td></td></tr>
+<tr><th colspan="6" align="left">RTX PRO 6000 · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>PL</th><th>Core</th><th>Mem</th></tr>
+<tr><td>Max</td><td align="right"><b>571</b></td><td align="right">575 W</td><td align="right">575 W</td><td align="right">+500 @≤3045</td><td align="right">810</td></tr>
+<tr><td>Balanced</td><td align="right"><b>562</b></td><td align="right">550 W</td><td align="right">550 W</td><td align="right">+500 @≤2970</td><td align="right">810</td></tr>
+<tr><td>Eco</td><td align="right"><b>252</b></td><td align="right">193 W</td><td align="right">420 W</td><td align="right">+400 @1305</td><td align="right">810</td></tr>
 </table>
 
 <table>
-<tr><th colspan="7" align="left">RTX 4090</th></tr>
-<tr><th colspan="5">Tuned</th><th colspan="2">No tuning (for rent)</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>TH/s</th><th>Power</th></tr>
-<tr><td>Max</td><td align="right"><b>388</b></td><td align="right">450 W</td><td align="right">+225</td><td align="right">810</td><td align="right"><b>308</b></td><td align="right">300 W</td></tr>
-<tr><td>Balanced</td><td align="right"><b>363</b></td><td align="right">350 W</td><td align="right">+300 @≤2790</td><td align="right">810</td><td align="right"><b>330</b></td><td align="right">350 W</td></tr>
-<tr><td>Eco</td><td align="right"><b>341</b></td><td align="right">300 W</td><td align="right">+225</td><td align="right">810</td><td align="right"><b>357</b></td><td align="right">450 W</td></tr>
+<tr><th colspan="6" align="left">RTX 4090 · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>PL</th><th>Core</th><th>Mem</th></tr>
+<tr><td>Max</td><td align="right"><b>388</b></td><td align="right">449 W</td><td align="right">450 W</td><td align="right">+225</td><td align="right">810</td></tr>
+<tr><td>Balanced</td><td align="right"><b>363</b></td><td align="right">349 W</td><td align="right">350 W</td><td align="right">+300 @≤2790</td><td align="right">810</td></tr>
+<tr><td>Eco</td><td align="right"><b>341</b></td><td align="right">300 W</td><td align="right">300 W</td><td align="right">+225</td><td align="right">810</td></tr>
+</table>
+
+<table>
+<tr><th colspan="4" align="left">No tuning (for rent)</th></tr>
+<tr><th>GPU</th><th>TH/s</th><th>Power</th><th>PL</th></tr>
+<tr><td><b>RTX 5090</b></td><td align="right"><b>402</b></td><td align="right">400 W</td><td align="right">400 W</td></tr>
+<tr><td></td><td align="right"><b>462</b></td><td align="right">500 W</td><td align="right">500 W</td></tr>
+<tr><td></td><td align="right"><b>481</b></td><td align="right">575 W</td><td align="right">575 W</td></tr>
+<tr><td><b>RTX 5080</b></td><td align="right"><b>226</b></td><td align="right">250 W</td><td align="right">250 W</td></tr>
+<tr><td></td><td align="right"><b>236</b></td><td align="right">285 W</td><td align="right">285 W</td></tr>
+<tr><td></td><td align="right"><b>240</b></td><td align="right">301 W</td><td align="right">350 W</td></tr>
+<tr><td><b>RTX 5070 Ti</b></td><td align="right"><b>197</b></td><td align="right">250 W</td><td align="right">250 W</td></tr>
+<tr><td></td><td align="right"><b>202</b></td><td align="right">270 W</td><td align="right">270 W</td></tr>
+<tr><td></td><td align="right"><b>203</b></td><td align="right">288 W</td><td align="right">300 W</td></tr>
+<tr><td><b>RTX 5060 Ti</b></td><td align="right"><b>105</b></td><td align="right">167 W</td><td align="right">180 W</td></tr>
+<tr><td><b>RTX PRO 6000</b></td><td align="right"><b>453</b></td><td align="right">420 W</td><td align="right">420 W</td></tr>
+<tr><td><b>RTX 4090</b></td><td align="right"><b>308</b></td><td align="right">300 W</td><td align="right">300 W</td></tr>
+<tr><td></td><td align="right"><b>330</b></td><td align="right">350 W</td><td align="right">350 W</td></tr>
+<tr><td></td><td align="right"><b>357</b></td><td align="right">450 W</td><td align="right">450 W</td></tr>
 </table>
 <!--hashrate:end-->
 
 </div>
 
-<p align="center"><sub>Tuned: set the power, core offset (@ locked core clock) and memory clock shown with <code>--pl</code>, <code>--core-offset</code>, <code>--lock-core</code>, <code>--lock-mem</code>. No tuning: stock clocks, power limit only, as on a rented card.</sub></p>
+<p align="center"><sub>Power is the board power measured while mining; PL is the power limit to set. Tuned: set the PL, core offset (@ locked core clock) and memory clock shown with <code>--pl</code>, <code>--core-offset</code>, <code>--lock-core</code>, <code>--lock-mem</code>. No tuning: stock clocks, power limit only, as on a rented card.</sub></p>
 
 <h2 align="center"><img src="assets/download.gif" alt="The fun cat slams a big MINE button" width="120"><br>Download</h2>
 

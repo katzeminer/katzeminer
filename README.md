@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://katzeminer.com"><img src="assets/banner.gif" alt="KatzeMiner: three miner cats at a mining rig" width="100%"></a>
+  <a href="https://katzeminer.com"><img src="https://katzeminer.com/img/github/banner.gif" alt="KatzeMiner: three miner cats at a mining rig" width="100%"></a>
 </p>
 
 <p align="center"><b>Crypto miner. Simple to start.</b><br>
@@ -13,7 +13,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 
 <p align="center"><b>Mining now:</b> Pearl &nbsp;·&nbsp; <b>Soon:</b> Pearl-FP8 · Quantus · Noid</p>
 
-<h2 align="center"><img src="assets/hashrate.gif" alt="Katze runs in a hamster wheel wired to a graphics card" width="120"><br>Hashrate</h2>
+<h2 align="center"><img src="https://katzeminer.com/img/github/hashrate.gif" alt="Katze runs in a hamster wheel wired to a graphics card" width="120"><br>Hashrate</h2>
 
 <p align="center">Pearl · TH/s</p>
 
@@ -92,9 +92,9 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 
 <p align="center"><sub>Power is the board power measured while mining; PL is the power limit to set. Tuned: set the PL, core offset (@ locked core clock) and memory clock shown with <code>--pl</code>, <code>--core-offset</code>, <code>--lock-core</code>, <code>--lock-mem</code>. No tuning: stock clocks, power limit only, as on a rented card.</sub></p>
 
-<h2 align="center"><img src="assets/download.gif" alt="The fun cat slams a big MINE button" width="120"><br>Download</h2>
+<h2 align="center"><img src="https://katzeminer.com/img/github/download.gif" alt="The fun cat slams a big MINE button" width="120"><br>Download</h2>
 
-<p align="center"><a href="https://github.com/katzeminer/katzeminer/releases/latest"><b>Latest release</b></a> · beta · <a href="QUICKSTART.md">five-minute quick start</a></p>
+<p align="center"><a href="https://github.com/katzeminer/katzeminer/releases/latest"><b>Latest release</b></a> · beta · <a href="https://katzeminer.com/docs/quickstart.html">five-minute quick start</a></p>
 
 <details open>
 <summary><b>Linux</b></summary>
@@ -104,7 +104,7 @@ tar xf katzeminer-*-linux-x86_64.tar.gz && cd katzeminer
 ./katzeminer -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET/rig1
 ```
 
-[Linux guide](docs/install-linux.md)
+[Linux guide](https://katzeminer.com/docs/install-linux.html)
 </details>
 
 <details>
@@ -114,7 +114,7 @@ tar xf katzeminer-*-linux-x86_64.tar.gz && cd katzeminer
 2. Set `WALLET=` and `WORKER=`. Save.
 3. Double-click it.
 
-[Windows guide](docs/install-windows.md)
+[Windows guide](https://katzeminer.com/docs/install-windows.html)
 </details>
 
 <details>
@@ -124,7 +124,7 @@ tar xf katzeminer-*-linux-x86_64.tar.gz && cd katzeminer
 2. Installation URL: `katzeminer-VERSION.tar.gz` from [Releases](https://github.com/katzeminer/katzeminer/releases/latest).
 3. Miner name `katzeminer`, algorithm `pearl`, wallet `%WAL%/%WORKER_NAME%`.
 
-[Mining OS guide](docs/hiveos-mmpos.md)
+[Mining OS guide](https://katzeminer.com/docs/hiveos-mmpos.html)
 </details>
 
 <details>
@@ -134,7 +134,7 @@ tar xf katzeminer-*-linux-x86_64.tar.gz && cd katzeminer
 2. Package URL: `katzeminer-VERSION.tar.gz` from [Releases](https://github.com/katzeminer/katzeminer/releases/latest).
 3. Coin PRL, then your pool and wallet.
 
-[Mining OS guide](docs/hiveos-mmpos.md)
+[Mining OS guide](https://katzeminer.com/docs/hiveos-mmpos.html)
 </details>
 
 <details>
@@ -145,16 +145,16 @@ docker run --gpus all ghcr.io/katzeminer/katzeminer:VERSION \
   -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET/rig1
 ```
 
-[Docker guide](docs/docker.md)
+[Docker guide](https://katzeminer.com/docs/docker.html)
 </details>
 
-Replace `YOUR_WALLET` with your address. [Verify downloads](docs/faq.md#verify-downloads) before running them.
+Replace `YOUR_WALLET` with your address. [Verify downloads](https://katzeminer.com/docs/faq.html#verify-downloads) before running them.
 
-<p align="center"><img src="assets/devfee.gif" alt="Katze cranks a conveyor that feeds kibble from graphics cards to a miner in a 99 % bowl, then eats a single kibble himself. 1 % devfee" width="300"></p>
+<p align="center"><img src="https://katzeminer.com/img/github/devfee.gif" alt="Katze cranks a conveyor that feeds kibble from graphics cards to a miner in a 99 % bowl, then eats a single kibble himself. 1 % devfee" width="300"></p>
 
 ## Docs
 
-[User guide](docs/guide.md) · [Pools](docs/pools.md) · [Options](docs/options.md) · [Overclocking](docs/overclocking.md) · [API](docs/api.md) · [Devfee](docs/devfee.md) · [FAQ](docs/faq.md)
+[User guide](https://katzeminer.com/docs/guide.html) · [Pools](https://katzeminer.com/docs/pools.html) · [Options](https://katzeminer.com/docs/options.html) · [Overclocking](https://katzeminer.com/docs/overclocking.html) · [API](https://katzeminer.com/docs/api.html) · [Devfee](https://katzeminer.com/docs/devfee.html) · [FAQ](https://katzeminer.com/docs/faq.html)
 
 ## Community
 

@@ -11,7 +11,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
   <img src="https://img.shields.io/badge/Linux%20·%20Windows%20·%20HiveOS%20·%20mmpOS%20·%20Docker-F7E7CF?style=flat-square&labelColor=08102B" alt="Platforms: Linux, Windows, HiveOS, mmpOS, Docker">
 </p>
 
-<p align="center"><b>Mining now:</b> Pearl &nbsp;·&nbsp; <b>Soon:</b> Pearl-FP8 · Quantus · Noid</p>
+<p align="center"><b>Mining now:</b> Pearl &nbsp;·&nbsp; <b>Soon:</b> Pearl-FP8 · Quantus</p>
 
 <h2 align="center"><img src="https://katzeminer.com/img/github/hashrate.gif" alt="Katze runs in a hamster wheel wired to a graphics card" width="120"><br>Hashrate</h2>
 

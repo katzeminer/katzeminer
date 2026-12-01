@@ -53,7 +53,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX PRO 6000 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>572</b></td><td align="right">575 W</td><td align="right">+500 @≤3045</td><td align="right">810</td><td align="right">—</td></tr>
+<tr><td>Max</td><td align="right"><b>579</b></td><td align="right">575 W</td><td align="right">+510 curve @≤3060</td><td align="right">405</td><td align="right">—</td></tr>
 <tr><td>Balanced</td><td align="right"><b>564</b></td><td align="right">550 W</td><td align="right">+500 @≤2970</td><td align="right">810</td><td align="right">—</td></tr>
 <tr><td>Eco</td><td align="right"><b>275</b></td><td align="right">200 W</td><td align="right">+480 curve @≤3075</td><td align="right">405</td><td align="right">—</td></tr>
 </table>

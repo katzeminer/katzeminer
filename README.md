@@ -178,6 +178,6 @@ Replace `YOUR_WALLET` with your address. [Verify downloads](https://katzeminer.c
 
 ## Community
 
-[katzeminer.com](https://katzeminer.com) · Discord and Telegram soon · Bugs and questions: [Issues](https://github.com/katzeminer/katzeminer/issues) (include version, OS, driver, card and log lines; remove wallets and tokens)
+[katzeminer.com](https://katzeminer.com) · [Discord](https://discord.gg/jQCkXNqNUA) · [Telegram](https://t.me/katzeminer_chat) · Bugs and questions: [Issues](https://github.com/katzeminer/katzeminer/issues) (include version, OS, driver, card and log lines; remove wallets and tokens)
 
 <p align="center"><sub>Mining costs electricity. We promise cats, not profit.</sub></p>

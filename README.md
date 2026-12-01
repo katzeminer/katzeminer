@@ -21,7 +21,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 5090 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>513</b></td><td align="right">473 W</td><td align="right">+375 curve @2940</td><td align="right">405</td><td align="right">−25 mV</td></tr>
+<tr><td>Power</td><td align="right"><b>513</b></td><td align="right">473 W</td><td align="right">+375 curve @2940</td><td align="right">405</td><td align="right">−25 mV</td></tr>
 <tr><td>Balanced</td><td align="right"><b>499</b></td><td align="right">400 W</td><td align="right">+360 curve @2895</td><td align="right">405</td><td align="right">−60 mV</td></tr>
 <tr><td>Eco</td><td align="right"><b>291</b></td><td align="right">197 W</td><td align="right">+405 curve @1650</td><td align="right">405</td><td align="right">−65 mV</td></tr>
 </table>
@@ -29,7 +29,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 5080 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>280</b></td><td align="right">332 W</td><td align="right">+450 curve</td><td align="right">7001</td><td align="right">−40 mV</td></tr>
+<tr><td>Power</td><td align="right"><b>280</b></td><td align="right">332 W</td><td align="right">+450 curve</td><td align="right">7001</td><td align="right">−40 mV</td></tr>
 <tr><td>Balanced</td><td align="right"><b>249</b></td><td align="right">198 W</td><td align="right">+420 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 <tr><td>Eco</td><td align="right"><b>209</b></td><td align="right">149 W</td><td align="right">+480 curve</td><td align="right">405</td><td align="right">−35 mV</td></tr>
 </table>
@@ -37,7 +37,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 5070 Ti · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>235</b></td><td align="right">300 W</td><td align="right">+400 @3240</td><td align="right">7001</td><td align="right">−35 mV</td></tr>
+<tr><td>Power</td><td align="right"><b>235</b></td><td align="right">300 W</td><td align="right">+400 @3240</td><td align="right">7001</td><td align="right">−35 mV</td></tr>
 <tr><td>Balanced</td><td align="right"><b>214</b></td><td align="right">196 W</td><td align="right">+440 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 <tr><td>Eco</td><td align="right"><b>196</b></td><td align="right">144 W</td><td align="right">+440 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 </table>
@@ -45,7 +45,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 5060 Ti · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>118</b></td><td align="right">177 W</td><td align="right">+400</td><td align="right">stock</td><td align="right">—</td></tr>
+<tr><td>Power</td><td align="right"><b>118</b></td><td align="right">177 W</td><td align="right">+400</td><td align="right">stock</td><td align="right">—</td></tr>
 <tr><td>Balanced</td><td align="right"><b>117</b></td><td align="right">137 W</td><td align="right">+550 curve @3120</td><td align="right">7001</td><td align="right">—</td></tr>
 <tr><td>Eco</td><td align="right"><b>102</b></td><td align="right">102 W</td><td align="right">+400 @2730</td><td align="right">810</td><td align="right">—</td></tr>
 </table>
@@ -53,7 +53,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX PRO 6000 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>579</b></td><td align="right">575 W</td><td align="right">+510 curve @≤3060</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><td>Power</td><td align="right"><b>579</b></td><td align="right">575 W</td><td align="right">+510 curve @≤3060</td><td align="right">405</td><td align="right">—</td></tr>
 <tr><td>Balanced</td><td align="right"><b>564</b></td><td align="right">550 W</td><td align="right">+500 @≤2970</td><td align="right">810</td><td align="right">—</td></tr>
 <tr><td>Eco</td><td align="right"><b>275</b></td><td align="right">200 W</td><td align="right">+480 curve @≤3075</td><td align="right">405</td><td align="right">—</td></tr>
 </table>
@@ -61,7 +61,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 4090 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>392</b></td><td align="right">448 W</td><td align="right">+250 @≤2955</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><td>Power</td><td align="right"><b>392</b></td><td align="right">448 W</td><td align="right">+250 @≤2955</td><td align="right">405</td><td align="right">—</td></tr>
 <tr><td>Balanced</td><td align="right"><b>370</b></td><td align="right">349 W</td><td align="right">+290 @≤2790</td><td align="right">405</td><td align="right">—</td></tr>
 <tr><td>Eco</td><td align="right"><b>353</b></td><td align="right">300 W</td><td align="right">+330 curve @≤2700</td><td align="right">405</td><td align="right">—</td></tr>
 </table>
@@ -85,6 +85,30 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <tr><td></td><td align="right"><b>358</b></td><td align="right">450 W</td></tr>
 </table>
 <!--hashrate:end-->
+
+</div>
+
+<h2 align="center">Tuning</h2>
+
+<p align="center">Add one flag. KatzeMiner sets up your card.</p>
+
+<div align="center">
+
+| Goal | |
+|---|---|
+| `--oc-profile eco` | less power, less heat |
+| `--oc-profile balanced` | **best for 24/7** ★ |
+| `--oc-profile power` | maximum hashrate |
+
+Then a level, how deep the tuning goes:
+
+| Level | |
+|---|---|
+| `:safe` | gentle, basic settings only |
+| `:normal` | **default**, fine for most cards |
+| `:pro` | pushed further, for good chips |
+
+Like `--oc-profile power:pro`. An unstable card steps down a level by itself. [Details](https://katzeminer.com/docs/overclocking.html)
 
 </div>
 

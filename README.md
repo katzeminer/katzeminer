@@ -21,9 +21,9 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 5090 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>513</b></td><td align="right">473 W</td><td align="right">+375 curve @2940</td><td align="right">405</td><td align="right">−25 mV</td></tr>
+<tr><td>Power</td><td align="right"><b>524</b></td><td align="right">485 W</td><td align="right">+350 curve @2940</td><td align="right">405</td><td align="right">−25 mV</td></tr>
 <tr><td>Balanced</td><td align="right"><b>499</b></td><td align="right">400 W</td><td align="right">+360 curve @2895</td><td align="right">405</td><td align="right">−60 mV</td></tr>
-<tr><td>Eco</td><td align="right"><b>291</b></td><td align="right">197 W</td><td align="right">+405 curve @1650</td><td align="right">405</td><td align="right">−65 mV</td></tr>
+<tr><td>Eco</td><td align="right"><b>438</b></td><td align="right">323 W</td><td align="right">+350 curve @2460</td><td align="right">405</td><td align="right">−55 mV</td></tr>
 </table>
 
 <table>
@@ -31,13 +31,13 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
 <tr><td>Power</td><td align="right"><b>280</b></td><td align="right">332 W</td><td align="right">+450 curve</td><td align="right">7001</td><td align="right">−40 mV</td></tr>
 <tr><td>Balanced</td><td align="right"><b>249</b></td><td align="right">198 W</td><td align="right">+420 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
-<tr><td>Eco</td><td align="right"><b>209</b></td><td align="right">149 W</td><td align="right">+480 curve</td><td align="right">405</td><td align="right">−35 mV</td></tr>
+<tr><td>Eco</td><td align="right"><b>219</b></td><td align="right">143 W</td><td align="right">+435 curve @2460</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 </table>
 
 <table>
 <tr><th colspan="6" align="left">RTX 5070 Ti · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>235</b></td><td align="right">300 W</td><td align="right">+400 @3240</td><td align="right">7001</td><td align="right">−35 mV</td></tr>
+<tr><td>Power</td><td align="right"><b>237</b></td><td align="right">300 W</td><td align="right">+375 @3240</td><td align="right">7001</td><td align="right">−30 mV</td></tr>
 <tr><td>Balanced</td><td align="right"><b>214</b></td><td align="right">196 W</td><td align="right">+440 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 <tr><td>Eco</td><td align="right"><b>196</b></td><td align="right">144 W</td><td align="right">+440 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 </table>
@@ -45,25 +45,25 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 5060 Ti · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>118</b></td><td align="right">177 W</td><td align="right">+400</td><td align="right">stock</td><td align="right">—</td></tr>
-<tr><td>Balanced</td><td align="right"><b>117</b></td><td align="right">137 W</td><td align="right">+550 curve @3120</td><td align="right">7001</td><td align="right">—</td></tr>
-<tr><td>Eco</td><td align="right"><b>102</b></td><td align="right">102 W</td><td align="right">+400 @2730</td><td align="right">810</td><td align="right">—</td></tr>
+<tr><td>Power</td><td align="right"><b>124</b></td><td align="right">180 W</td><td align="right">+550 curve</td><td align="right">stock</td><td align="right">—</td></tr>
+<tr><td>Balanced</td><td align="right"><b>119</b></td><td align="right">136 W</td><td align="right">+525 curve @3120</td><td align="right">7001</td><td align="right">—</td></tr>
+<tr><td>Eco</td><td align="right"><b>107</b></td><td align="right">98 W</td><td align="right">+550 curve @2835</td><td align="right">810</td><td align="right">—</td></tr>
 </table>
 
 <table>
 <tr><th colspan="6" align="left">RTX PRO 6000 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
 <tr><td>Power</td><td align="right"><b>579</b></td><td align="right">575 W</td><td align="right">+510 curve @≤3060</td><td align="right">405</td><td align="right">—</td></tr>
-<tr><td>Balanced</td><td align="right"><b>564</b></td><td align="right">550 W</td><td align="right">+500 @≤2970</td><td align="right">810</td><td align="right">—</td></tr>
-<tr><td>Eco</td><td align="right"><b>275</b></td><td align="right">200 W</td><td align="right">+480 curve @≤3075</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><td>Balanced</td><td align="right"><b>539</b></td><td align="right">500 W</td><td align="right">+480 curve @≤3075</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><td>Eco</td><td align="right"><b>397</b></td><td align="right">300 W</td><td align="right">+450 curve @≤3075</td><td align="right">405</td><td align="right">—</td></tr>
 </table>
 
 <table>
 <tr><th colspan="6" align="left">RTX 4090 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>392</b></td><td align="right">448 W</td><td align="right">+250 @≤2955</td><td align="right">405</td><td align="right">—</td></tr>
-<tr><td>Balanced</td><td align="right"><b>370</b></td><td align="right">349 W</td><td align="right">+290 @≤2790</td><td align="right">405</td><td align="right">—</td></tr>
-<tr><td>Eco</td><td align="right"><b>353</b></td><td align="right">300 W</td><td align="right">+330 curve @≤2700</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><td>Power</td><td align="right"><b>398</b></td><td align="right">440 W</td><td align="right">+240 curve @≤2940</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><td>Balanced</td><td align="right"><b>377</b></td><td align="right">350 W</td><td align="right">+305 curve @≤2790</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><td>Eco</td><td align="right"><b>358</b></td><td align="right">300 W</td><td align="right">+315 curve @≤2700</td><td align="right">405</td><td align="right">—</td></tr>
 </table>
 
 <table>

@@ -21,25 +21,25 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 5090 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>513*</b></td><td align="right">473 W</td><td align="right">+375 curve @2940</td><td align="right">405</td><td align="right">−25 mV</td></tr>
-<tr><td>Balanced</td><td align="right"><b>499*</b></td><td align="right">400 W</td><td align="right">+360 curve @2895</td><td align="right">405</td><td align="right">−60 mV</td></tr>
+<tr><td>Max</td><td align="right"><b>513</b></td><td align="right">473 W</td><td align="right">+375 curve @2940</td><td align="right">405</td><td align="right">−25 mV</td></tr>
+<tr><td>Balanced</td><td align="right"><b>499</b></td><td align="right">400 W</td><td align="right">+360 curve @2895</td><td align="right">405</td><td align="right">−60 mV</td></tr>
 <tr><td>Eco</td><td align="right"><b>291</b></td><td align="right">197 W</td><td align="right">+405 curve @1650</td><td align="right">405</td><td align="right">−65 mV</td></tr>
 </table>
 
 <table>
 <tr><th colspan="6" align="left">RTX 5080 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Max</td><td align="right"><b>280*</b></td><td align="right">332 W</td><td align="right">+450 curve</td><td align="right">7001</td><td align="right">−40 mV</td></tr>
-<tr><td>Balanced</td><td align="right"><b>249*</b></td><td align="right">198 W</td><td align="right">+420 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
-<tr><td>Eco</td><td align="right"><b>209*</b></td><td align="right">149 W</td><td align="right">+480 curve</td><td align="right">405</td><td align="right">−35 mV</td></tr>
+<tr><td>Max</td><td align="right"><b>280</b></td><td align="right">332 W</td><td align="right">+450 curve</td><td align="right">7001</td><td align="right">−40 mV</td></tr>
+<tr><td>Balanced</td><td align="right"><b>249</b></td><td align="right">198 W</td><td align="right">+420 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
+<tr><td>Eco</td><td align="right"><b>209</b></td><td align="right">149 W</td><td align="right">+480 curve</td><td align="right">405</td><td align="right">−35 mV</td></tr>
 </table>
 
 <table>
 <tr><th colspan="6" align="left">RTX 5070 Ti · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
 <tr><td>Max</td><td align="right"><b>235</b></td><td align="right">300 W</td><td align="right">+400 @3240</td><td align="right">7001</td><td align="right">−35 mV</td></tr>
-<tr><td>Balanced</td><td align="right"><b>214*</b></td><td align="right">196 W</td><td align="right">+440 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
-<tr><td>Eco</td><td align="right"><b>196*</b></td><td align="right">144 W</td><td align="right">+440 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
+<tr><td>Balanced</td><td align="right"><b>214</b></td><td align="right">196 W</td><td align="right">+440 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
+<tr><td>Eco</td><td align="right"><b>196</b></td><td align="right">144 W</td><td align="right">+440 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 </table>
 
 <table>
@@ -75,22 +75,18 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <tr><td><b>RTX 5080</b></td><td align="right"><b>226</b></td><td align="right">250 W</td></tr>
 <tr><td></td><td align="right"><b>236</b></td><td align="right">285 W</td></tr>
 <tr><td></td><td align="right"><b>242</b></td><td align="right">334 W</td></tr>
-<tr><td><b>RTX 5070 Ti</b></td><td align="right"><b>198*</b></td><td align="right">250 W</td></tr>
-<tr><td></td><td align="right"><b>202*</b></td><td align="right">270 W</td></tr>
+<tr><td><b>RTX 5070 Ti</b></td><td align="right"><b>198</b></td><td align="right">250 W</td></tr>
+<tr><td></td><td align="right"><b>202</b></td><td align="right">270 W</td></tr>
 <tr><td></td><td align="right"><b>203</b></td><td align="right">288 W</td></tr>
 <tr><td><b>RTX 5060 Ti</b></td><td align="right"><b>106</b></td><td align="right">174 W</td></tr>
 <tr><td><b>RTX PRO 6000</b></td><td align="right"><b>454</b></td><td align="right">420 W</td></tr>
-<tr><td><b>RTX 4090</b></td><td align="right"><b>309*</b></td><td align="right">300 W</td></tr>
-<tr><td></td><td align="right"><b>330*</b></td><td align="right">350 W</td></tr>
+<tr><td><b>RTX 4090</b></td><td align="right"><b>309</b></td><td align="right">300 W</td></tr>
+<tr><td></td><td align="right"><b>330</b></td><td align="right">350 W</td></tr>
 <tr><td></td><td align="right"><b>358</b></td><td align="right">450 W</td></tr>
 </table>
 <!--hashrate:end-->
 
 </div>
-
-<!--hashrate-legend:start-->
-<p align="center"><sub><b>Power:</b> the board power measured while mining. <b>Core:</b> core clock offset @ locked core clock, MHz (≤ is a clock range from the card's minimum). <i>+N curve</i>: the offset was set on the voltage/frequency curve, not as one flat offset. <b>Mem:</b> memory clock, MHz; 405 is the low memory state (<code>--lock-mem 405</code>). <b>Volt:</b> core voltage offset; — means none. <b>*</b> this release cannot repeat every setting of that run (the curve, a clock-lock mode, the undervolt or the kernel), so its copied options are Relaxed: expect a lower hashrate than in the table. <b>No tuning:</b> stock clocks, power limit only, as on a rented card. <b>Copy:</b> <b>Exact</b> repeats every setting of the run with the same kernel. <b>Relaxed</b> keeps the power limit and clocks without the undervolt; the miner picks the kernel and steps the overclock down by itself if the card makes errors.</sub></p>
-<!--hashrate-legend:end-->
 
 <h2 align="center"><img src="https://katzeminer.com/img/github/download.gif" alt="The fun cat slams a big MINE button" width="120"><br>Download</h2>
 

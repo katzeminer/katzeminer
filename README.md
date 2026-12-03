@@ -19,52 +19,274 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 
 <!--hashrate:start-->
 <table>
-<tr><th colspan="6" align="left">RTX 5090 · Tuned</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>524</b></td><td align="right">485 W</td><td align="right">+350 curve @2940</td><td align="right">405</td><td align="right">−25 mV</td></tr>
-<tr><td>Balanced</td><td align="right"><b>499</b></td><td align="right">400 W</td><td align="right">+360 curve @2895</td><td align="right">405</td><td align="right">−60 mV</td></tr>
-<tr><td>Eco</td><td align="right"><b>438</b></td><td align="right">323 W</td><td align="right">+350 curve @2460</td><td align="right">405</td><td align="right">−55 mV</td></tr>
+<tr><th colspan="7" align="left">RTX 5090 · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
+<tr><td>Power</td><td align="right"><b>524</b></td><td align="right">485 W</td><td align="right">+350 curve @​2940</td><td align="right">405</td><td align="right">−25 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5090.power">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>499</b></td><td align="right">400 W</td><td align="right">+360 curve @​2895</td><td align="right">405</td><td align="right">−60 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5090.balanced">details</a></td></tr>
+<tr><td>Eco</td><td align="right"><b>438</b></td><td align="right">323 W</td><td align="right">+350 curve @​2460</td><td align="right">405</td><td align="right">−55 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5090.eco">details</a></td></tr>
 </table>
 
-<table>
-<tr><th colspan="6" align="left">RTX 5080 · Tuned</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>284</b></td><td align="right">339 W</td><td align="right">+525 curve @≤3255</td><td align="right">7001</td><td align="right">—</td></tr>
-<tr><td>Balanced</td><td align="right"><b>249</b></td><td align="right">198 W</td><td align="right">+420 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
-<tr><td>Eco</td><td align="right"><b>219</b></td><td align="right">143 W</td><td align="right">+435 curve @2460</td><td align="right">405</td><td align="right">−40 mV</td></tr>
-</table>
+<details>
+<summary><b>⚙ Settings and miner options · RTX 5090</b></summary>
+
+<b>Power</b> · 524 TH/s · 485 W · 1.08 TH/W · built-in profile <code>power:pro</code> · <a href="https://katzeminer.com/#bench=rtx-5090.power.pro">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>500 W</td></tr><tr><td>Core lock</td><td>2940 MHz</td></tr><tr><td>V/F curve</td><td>45–82 +350</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>−25 mV</td></tr></table>
+
+```
+--oc-profile power:pro
+```
+
+```
+--pl 500 --lock-core 2940 --vf-points 45-82:+350 --lock-mem 405 --vddc-offset=-25 --gpu-kernel perf-12
+```
+
+<b>Balanced</b> · 499 TH/s · 400 W · 1.25 TH/W · Record run · <a href="https://katzeminer.com/#bench=rtx-5090.balanced.record">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>400 W</td></tr><tr><td>Core lock</td><td>2895 MHz</td></tr><tr><td>V/F curve</td><td>45–76 +360</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>−60 mV</td></tr></table>
+
+```
+--pl 400 --lock-core 2895 --vf-points 45-76:+360 --lock-mem 405 --vddc-offset=-60 --gpu-kernel perf-12
+```
+
+<sub>The miner cannot set the XBAR clock: the options repeat the run as closely as it can.</sub>
+
+<b>Eco</b> · 438 TH/s · 323 W · 1.36 TH/W · built-in profile <code>eco:pro</code> · <a href="https://katzeminer.com/#bench=rtx-5090.eco.pro">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>400 W</td></tr><tr><td>Core lock</td><td>2460 MHz</td></tr><tr><td>V/F curve</td><td>30–78 +350</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>−55 mV</td></tr></table>
+
+```
+--oc-profile eco:pro
+```
+
+```
+--pl 400 --lock-core 2460 --vf-points 30-78:+350 --lock-mem 405 --vddc-offset=-55 --gpu-kernel perf-12
+```
+
+</details>
 
 <table>
-<tr><th colspan="6" align="left">RTX 5070 Ti · Tuned</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>239</b></td><td align="right">300 W</td><td align="right">+500 curve @≤3300</td><td align="right">7001</td><td align="right">—</td></tr>
-<tr><td>Balanced</td><td align="right"><b>217</b></td><td align="right">198 W</td><td align="right">+460 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
-<tr><td>Eco</td><td align="right"><b>199</b></td><td align="right">147 W</td><td align="right">+460 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
+<tr><th colspan="7" align="left">RTX 5080 · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
+<tr><td>Power</td><td align="right"><b>284</b></td><td align="right">339 W</td><td align="right">+525 curve @​≤3255</td><td align="right">7001</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5080.power">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>249</b></td><td align="right">198 W</td><td align="right">+420 curve</td><td align="right">405</td><td align="right">−40 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5080.balanced">details</a></td></tr>
+<tr><td>Eco</td><td align="right"><b>219</b></td><td align="right">143 W</td><td align="right">+435 curve @​2460</td><td align="right">405</td><td align="right">−40 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5080.eco">details</a></td></tr>
 </table>
 
-<table>
-<tr><th colspan="6" align="left">RTX 5060 Ti · Tuned</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>124</b></td><td align="right">180 W</td><td align="right">+550 curve</td><td align="right">stock</td><td align="right">—</td></tr>
-<tr><td>Balanced</td><td align="right"><b>120</b></td><td align="right">133 W</td><td align="right">+610 curve @≤3195</td><td align="right">7001</td><td align="right">—</td></tr>
-<tr><td>Eco</td><td align="right"><b>110</b></td><td align="right">90 W</td><td align="right">+600 curve @≤2910</td><td align="right">810</td><td align="right">—</td></tr>
-</table>
+<details>
+<summary><b>⚙ Settings and miner options · RTX 5080</b></summary>
+
+<b>Power</b> · 284 TH/s · 339 W · 0.84 TH/W · built-in profile <code>power:extreme</code> (next release) · <a href="https://katzeminer.com/#bench=rtx-5080.power.extreme">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>350 W</td></tr><tr><td>Core lock</td><td>180–3255 MHz · boost ceiling</td></tr><tr><td>V/F curve</td><td>45–90 +525 · 91–95 +455 · 96–100 +370 · 101–126 −500</td></tr><tr><td>Memory</td><td>lock 7001 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--oc-profile power:extreme
+```
+
+```
+--pl 350 --lock-core 180:3255 --lock-core-mode 1 --vf-points 45-90:+525/91-95:+455/96-100:+370/101-126:-500 --lock-mem 7001 --gpu-kernel perf-12
+```
+
+<b>Balanced</b> · 249 TH/s · 198 W · 1.26 TH/W · Record run · <a href="https://katzeminer.com/#bench=rtx-5080.balanced.record">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>250 W</td></tr><tr><td>Core lock</td><td>—</td></tr><tr><td>V/F curve</td><td>20–69 +420 · 70–126 −600</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>−40 mV</td></tr></table>
+
+```
+--pl 250 --vf-points 20-69:+420/70-126:-600 --lock-mem 405 --vddc-offset=-40 --gpu-kernel perf-12
+```
+
+<sub>The miner cannot set the voltage offset applied under load (the miner sets it at start): the options repeat the run as closely as it can.</sub>
+
+<b>Eco</b> · 219 TH/s · 143 W · 1.53 TH/W · built-in profile <code>eco:pro</code> · <a href="https://katzeminer.com/#bench=rtx-5080.eco.pro">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>250 W</td></tr><tr><td>Core lock</td><td>2460 MHz</td></tr><tr><td>V/F curve</td><td>20–72 +435</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>−40 mV</td></tr></table>
+
+```
+--oc-profile eco:pro
+```
+
+```
+--pl 250 --lock-core 2460 --vf-points 20-72:+435 --lock-mem 405 --vddc-offset=-40 --gpu-kernel perf-12
+```
+
+</details>
 
 <table>
-<tr><th colspan="6" align="left">RTX PRO 6000 · Tuned</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>579</b></td><td align="right">575 W</td><td align="right">+510 curve @≤3060</td><td align="right">405</td><td align="right">—</td></tr>
-<tr><td>Balanced</td><td align="right"><b>539</b></td><td align="right">500 W</td><td align="right">+480 curve @≤3075</td><td align="right">405</td><td align="right">—</td></tr>
-<tr><td>Eco</td><td align="right"><b>397</b></td><td align="right">300 W</td><td align="right">+450 curve @≤3075</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><th colspan="7" align="left">RTX 5070 Ti · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
+<tr><td>Power</td><td align="right"><b>239</b></td><td align="right">300 W</td><td align="right">+500 curve @​≤3300</td><td align="right">7001</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5070-ti.power">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>217</b></td><td align="right">198 W</td><td align="right">+460 curve</td><td align="right">405</td><td align="right">−40 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5070-ti.balanced">details</a></td></tr>
+<tr><td>Eco</td><td align="right"><b>199</b></td><td align="right">147 W</td><td align="right">+460 curve</td><td align="right">405</td><td align="right">−40 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5070-ti.eco">details</a></td></tr>
 </table>
 
+<details>
+<summary><b>⚙ Settings and miner options · RTX 5070 Ti</b></summary>
+
+<b>Power</b> · 239 TH/s · 300 W · 0.80 TH/W · Record run · <a href="https://katzeminer.com/#bench=rtx-5070-ti.power.record">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>300 W</td></tr><tr><td>Core lock</td><td>210–3300 MHz · boost ceiling</td></tr><tr><td>V/F curve</td><td>20–94 +500 · 95–99 +400 · 100–126 −500</td></tr><tr><td>Memory</td><td>lock 7001 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--pl 300 --lock-core 210:3300 --lock-core-mode 1 --vf-points 20-94:+500/95-99:+400/100-126:-500 --lock-mem 7001 --gpu-kernel perf-12
+```
+
+<b>Balanced</b> · 217 TH/s · 198 W · 1.10 TH/W · Record run · <a href="https://katzeminer.com/#bench=rtx-5070-ti.balanced.record">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>250 W</td></tr><tr><td>Core lock</td><td>—</td></tr><tr><td>V/F curve</td><td>20–78 +460 · 79–126 −500</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>−40 mV</td></tr></table>
+
+```
+--pl 250 --vf-points 20-78:+460/79-126:-500 --lock-mem 405 --vddc-offset=-40 --gpu-kernel perf-12
+```
+
+<sub>The miner cannot set the voltage offset applied under load (the miner sets it at start): the options repeat the run as closely as it can.</sub>
+
+<b>Eco</b> · 199 TH/s · 147 W · 1.35 TH/W · Record run · <a href="https://katzeminer.com/#bench=rtx-5070-ti.eco.record">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>250 W</td></tr><tr><td>Core lock</td><td>—</td></tr><tr><td>V/F curve</td><td>20–66 +460 · 67–126 −500</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>−40 mV</td></tr></table>
+
+```
+--pl 250 --vf-points 20-66:+460/67-126:-500 --lock-mem 405 --vddc-offset=-40 --gpu-kernel perf-12
+```
+
+<sub>The miner cannot set the voltage offset applied under load (the miner sets it at start): the options repeat the run as closely as it can.</sub>
+
+</details>
+
 <table>
-<tr><th colspan="6" align="left">RTX 4090 · Tuned</th></tr>
-<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>398</b></td><td align="right">440 W</td><td align="right">+240 curve @≤2940</td><td align="right">405</td><td align="right">—</td></tr>
-<tr><td>Balanced</td><td align="right"><b>377</b></td><td align="right">350 W</td><td align="right">+305 curve @≤2790</td><td align="right">405</td><td align="right">—</td></tr>
-<tr><td>Eco</td><td align="right"><b>358</b></td><td align="right">300 W</td><td align="right">+315 curve @≤2700</td><td align="right">405</td><td align="right">—</td></tr>
+<tr><th colspan="7" align="left">RTX 5060 Ti · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
+<tr><td>Power</td><td align="right"><b>124</b></td><td align="right">180 W</td><td align="right">+550 curve</td><td align="right">stock</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.power">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>120</b></td><td align="right">133 W</td><td align="right">+610 curve @​≤3195</td><td align="right">7001</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced">details</a></td></tr>
+<tr><td>Eco</td><td align="right"><b>110</b></td><td align="right">90 W</td><td align="right">+600 curve @​≤2910</td><td align="right">810</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco">details</a></td></tr>
 </table>
+
+<details>
+<summary><b>⚙ Settings and miner options · RTX 5060 Ti</b></summary>
+
+<b>Power</b> · 124 TH/s · 180 W · 0.69 TH/W · built-in profile <code>power:extreme</code> (next release) · <a href="https://katzeminer.com/#bench=rtx-5060-ti.power.extreme">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>180 W</td></tr><tr><td>Core lock</td><td>—</td></tr><tr><td>V/F curve</td><td>45–98 +550</td></tr><tr><td>Memory</td><td>stock</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--oc-profile power:extreme
+```
+
+```
+--pl 180 --vf-points 45-98:+550 --gpu-kernel perf-12
+```
+
+<b>Balanced</b> · 120 TH/s · 133 W · 0.90 TH/W · Record run · <a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced.record">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>180 W</td></tr><tr><td>Core lock</td><td>210–3195 MHz · boost ceiling</td></tr><tr><td>V/F curve</td><td>20–92 +610 · 93–126 −500</td></tr><tr><td>Memory</td><td>lock 7001 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--pl 180 --lock-core 210:3195 --lock-core-mode 1 --vf-points 20-92:+610/93-126:-500 --lock-mem 7001 --gpu-kernel perf-12
+```
+
+<b>Eco</b> · 110 TH/s · 90 W · 1.22 TH/W · Record run · <a href="https://katzeminer.com/#bench=rtx-5060-ti.eco.record">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>180 W</td></tr><tr><td>Core lock</td><td>210–2910 MHz · boost ceiling</td></tr><tr><td>V/F curve</td><td>20–85 +600 · 86–126 −600</td></tr><tr><td>Memory</td><td>lock 810 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--pl 180 --lock-core 210:2910 --lock-core-mode 1 --vf-points 20-85:+600/86-126:-600 --lock-mem 810 --gpu-kernel perf-12
+```
+
+</details>
+
+<table>
+<tr><th colspan="7" align="left">RTX PRO 6000 · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
+<tr><td>Power</td><td align="right"><b>579</b></td><td align="right">575 W</td><td align="right">+510 curve @​≤3060</td><td align="right">405</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-pro-6000.power">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>539</b></td><td align="right">500 W</td><td align="right">+480 curve @​≤3075</td><td align="right">405</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-pro-6000.balanced">details</a></td></tr>
+<tr><td>Eco</td><td align="right"><b>397</b></td><td align="right">300 W</td><td align="right">+450 curve @​≤3075</td><td align="right">405</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-pro-6000.eco">details</a></td></tr>
+</table>
+
+<details>
+<summary><b>⚙ Settings and miner options · RTX PRO 6000</b></summary>
+
+<b>Power</b> · 579 TH/s · 575 W · 1.01 TH/W · built-in profile <code>power:extreme</code> (next release) · <a href="https://katzeminer.com/#bench=rtx-pro-6000.power.extreme">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>575 W</td></tr><tr><td>Core lock</td><td>210–3060 MHz</td></tr><tr><td>V/F curve</td><td>60–77 +510 · 78–126 −700</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--oc-profile power:extreme
+```
+
+```
+--pl 575 --lock-core 210:3060 --vf-points 60-77:+510/78-126:-700 --lock-mem 405 --gpu-kernel perf-12
+```
+
+<b>Balanced</b> · 539 TH/s · 500 W · 1.08 TH/W · Record run · <a href="https://katzeminer.com/#bench=rtx-pro-6000.balanced.record">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>500 W</td></tr><tr><td>Core lock</td><td>180–3075 MHz · boost ceiling</td></tr><tr><td>V/F curve</td><td>30–95 +480</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--pl 500 --lock-core 180:3075 --lock-core-mode 1 --vf-points 30-95:+480 --lock-mem 405 --fan 95 --gpu-kernel perf-12
+```
+
+<b>Eco</b> · 397 TH/s · 300 W · 1.32 TH/W · built-in profile <code>eco:pro</code> · <a href="https://katzeminer.com/#bench=rtx-pro-6000.eco.pro">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>300 W</td></tr><tr><td>Core lock</td><td>180–3075 MHz · boost ceiling</td></tr><tr><td>V/F curve</td><td>15–80 +450</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--oc-profile eco:pro
+```
+
+```
+--pl 300 --lock-core 180:3075 --lock-core-mode 1 --vf-points 15-80:+450 --lock-mem 405 --gpu-kernel perf-12
+```
+
+</details>
+
+<table>
+<tr><th colspan="7" align="left">RTX 4090 · Tuned</th></tr>
+<tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
+<tr><td>Power</td><td align="right"><b>398</b></td><td align="right">440 W</td><td align="right">+240 curve @​≤2940</td><td align="right">405</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-4090.power">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>377</b></td><td align="right">350 W</td><td align="right">+305 curve @​≤2790</td><td align="right">405</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-4090.balanced">details</a></td></tr>
+<tr><td>Eco</td><td align="right"><b>358</b></td><td align="right">300 W</td><td align="right">+315 curve @​≤2700</td><td align="right">405</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-4090.eco">details</a></td></tr>
+</table>
+
+<details>
+<summary><b>⚙ Settings and miner options · RTX 4090</b></summary>
+
+<b>Power</b> · 398 TH/s · 440 W · 0.90 TH/W · built-in profile <code>power:pro</code> · <a href="https://katzeminer.com/#bench=rtx-4090.power.pro">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>450 W</td></tr><tr><td>Core lock</td><td>180–2940 MHz</td></tr><tr><td>V/F curve</td><td>35–95 +240 · 96–115 +200</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--oc-profile power:pro
+```
+
+```
+--pl 450 --lock-core 180:2940 --vf-points 35-95:+240/96-115:+200 --lock-mem 405 --gpu-kernel perf-2
+```
+
+<b>Balanced</b> · 377 TH/s · 350 W · 1.08 TH/W · built-in profile <code>balanced:pro</code> · <a href="https://katzeminer.com/#bench=rtx-4090.balanced.pro">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>350 W</td></tr><tr><td>Core lock</td><td>180–2790 MHz · boost ceiling</td></tr><tr><td>V/F curve</td><td>25–70 +305 · 71–80 +290 · 81–115 +240</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--oc-profile balanced:pro
+```
+
+```
+--pl 350 --lock-core 180:2790 --lock-core-mode 1 --vf-points 25-70:+305/71-80:+290/81-115:+240 --lock-mem 405 --gpu-kernel eff-2
+```
+
+<b>Eco</b> · 358 TH/s · 300 W · 1.19 TH/W · built-in profile <code>eco:pro</code> · <a href="https://katzeminer.com/#bench=rtx-4090.eco.pro">all sources ↗</a>
+
+<table><tr><td>Power limit</td><td>300 W</td></tr><tr><td>Core lock</td><td>180–2700 MHz · boost ceiling</td></tr><tr><td>V/F curve</td><td>25–70 +315 · 71–74 +290 · 75–115 +240</td></tr><tr><td>Memory</td><td>lock 405 MHz</td></tr><tr><td>Core voltage</td><td>—</td></tr></table>
+
+```
+--oc-profile eco:pro
+```
+
+```
+--pl 300 --lock-core 180:2700 --lock-core-mode 1 --vf-points 25-70:+315/71-74:+290/75-115:+240 --lock-mem 405 --gpu-kernel eff-2
+```
+
+</details>
 
 <table>
 <tr><th colspan="3" align="left">No tuning (for rent)</th></tr>

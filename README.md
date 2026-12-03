@@ -29,7 +29,7 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <table>
 <tr><th colspan="6" align="left">RTX 5080 · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th></tr>
-<tr><td>Power</td><td align="right"><b>282</b></td><td align="right">315 W</td><td align="right">+525 curve @≤3255</td><td align="right">7001</td><td align="right">—</td></tr>
+<tr><td>Power</td><td align="right"><b>284</b></td><td align="right">339 W</td><td align="right">+525 curve @≤3255</td><td align="right">7001</td><td align="right">—</td></tr>
 <tr><td>Balanced</td><td align="right"><b>249</b></td><td align="right">198 W</td><td align="right">+420 curve</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 <tr><td>Eco</td><td align="right"><b>219</b></td><td align="right">143 W</td><td align="right">+435 curve @2460</td><td align="right">405</td><td align="right">−40 mV</td></tr>
 </table>

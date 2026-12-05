@@ -137,14 +137,14 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <tr><th colspan="7" align="left">RTX 5060 Ti · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
 <tr><td>Power</td><td align="right"><b>124</b></td><td align="right">180 W</td><td align="right">+550 curve</td><td align="right">stock</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.power">details</a></td></tr>
-<tr><td>Balanced</td><td align="right"><b>120</b></td><td align="right">133 W</td><td align="right">+610 curve @​≤3195</td><td align="right">7001</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced">details</a></td></tr>
-<tr><td>Eco</td><td align="right"><b>110</b></td><td align="right">90 W</td><td align="right">+600 curve @​≤2910</td><td align="right">810</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>120</b></td><td align="right">139 W</td><td align="right">+625 curve @​≤3210</td><td align="right">7001</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced">details</a></td></tr>
+<tr><td>Eco</td><td align="right"><b>110</b></td><td align="right">101 W</td><td align="right">+635 curve @​≤2940</td><td align="right">810</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco">details</a></td></tr>
 </table>
 
 <details>
 <summary><b>⚙ Settings and miner options · RTX 5060 Ti</b></summary>
 
-<table><tr><th width="22%"></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.power.extreme">Power</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced.record">Balanced</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco.record">Eco</a></th></tr><tr><td>TH/s</td><td align="center"><b>124</b></td><td align="center"><b>120</b></td><td align="center"><b>110</b></td></tr><tr><td>Board power</td><td align="center">180 W</td><td align="center">133 W</td><td align="center">90 W</td></tr><tr><td>Efficiency</td><td align="center">0.69 TH/W</td><td align="center">0.90 TH/W</td><td align="center">1.22 TH/W</td></tr><tr><td>Source</td><td align="center"><code>power:extreme</code><br><sub>next release</sub></td><td align="center">Record run</td><td align="center">Record run</td></tr><tr><td>Power limit</td><td align="center">180 W</td><td align="center">180 W</td><td align="center">180 W</td></tr><tr><td>Core lock</td><td align="center">—</td><td align="center">210–3195 MHz<br>boost ceiling</td><td align="center">210–2910 MHz<br>boost ceiling</td></tr><tr><td>V/F curve</td><td align="center">45–98 +550</td><td align="center">20–92 +610<br>93–126 −500</td><td align="center">20–85 +600<br>86–126 −600</td></tr><tr><td>Memory</td><td align="center">stock</td><td align="center">lock 7001 MHz</td><td align="center">lock 810 MHz</td></tr><tr><td>Core voltage</td><td align="center">—</td><td align="center">—</td><td align="center">—</td></tr></table>
+<table><tr><th width="22%"></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.power.extreme">Power</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced.record">Balanced</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco.record">Eco</a></th></tr><tr><td>TH/s</td><td align="center"><b>124</b></td><td align="center"><b>120</b></td><td align="center"><b>110</b></td></tr><tr><td>Board power</td><td align="center">180 W</td><td align="center">139 W</td><td align="center">101 W</td></tr><tr><td>Efficiency</td><td align="center">0.69 TH/W</td><td align="center">0.86 TH/W</td><td align="center">1.09 TH/W</td></tr><tr><td>Source</td><td align="center"><code>power:extreme</code><br><sub>next release</sub></td><td align="center">Record run</td><td align="center">Record run</td></tr><tr><td>Power limit</td><td align="center">180 W</td><td align="center">180 W</td><td align="center">180 W</td></tr><tr><td>Core lock</td><td align="center">—</td><td align="center">210–3210 MHz<br>boost ceiling</td><td align="center">210–2940 MHz<br>boost ceiling</td></tr><tr><td>V/F curve</td><td align="center">45–98 +550</td><td align="center">20–92 +625<br>93–126 −500</td><td align="center">20–84 +635<br>85–126 −600</td></tr><tr><td>Memory</td><td align="center">stock</td><td align="center">lock 7001 MHz</td><td align="center">lock 810 MHz</td></tr><tr><td>Core voltage</td><td align="center">—</td><td align="center">—</td><td align="center">—</td></tr></table>
 
 <b>Power</b>
 
@@ -159,13 +159,13 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <b>Balanced</b>
 
 ```
---pl 180 --lock-core 210:3195 --lock-core-mode 1 --vf-points 20-92:+610/93-126:-500 --lock-mem 7001 --gpu-kernel perf-12
+--pl 180 --lock-core 210:3210 --lock-core-mode 1 --vf-points 20-92:+625/93-126:-500 --lock-mem 7001 --gpu-kernel perf-12
 ```
 
 <b>Eco</b>
 
 ```
---pl 180 --lock-core 210:2910 --lock-core-mode 1 --vf-points 20-85:+600/86-126:-600 --lock-mem 810 --gpu-kernel perf-12
+--pl 180 --lock-core 210:2940 --lock-core-mode 1 --vf-points 20-84:+635/85-126:-600 --lock-mem 810 --gpu-kernel perf-12
 ```
 
 </details>
@@ -266,9 +266,9 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
 <tr><td></td><td align="right"><b>203</b></td><td align="right">288 W</td></tr>
 <tr><td><b>RTX 5060 Ti</b></td><td align="right"><b>106</b></td><td align="right">174 W</td></tr>
 <tr><td><b>RTX PRO 6000</b></td><td align="right"><b>454</b></td><td align="right">420 W</td></tr>
-<tr><td><b>RTX 4090</b></td><td align="right"><b>309</b></td><td align="right">300 W</td></tr>
-<tr><td></td><td align="right"><b>330</b></td><td align="right">350 W</td></tr>
-<tr><td></td><td align="right"><b>358</b></td><td align="right">450 W</td></tr>
+<tr><td><b>RTX 4090</b></td><td align="right"><b>314</b></td><td align="right">300 W</td></tr>
+<tr><td></td><td align="right"><b>334</b></td><td align="right">350 W</td></tr>
+<tr><td></td><td align="right"><b>361</b></td><td align="right">449 W</td></tr>
 </table>
 <!--hashrate:end-->
 

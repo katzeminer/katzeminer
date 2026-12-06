@@ -2,8 +2,8 @@
   <a href="https://katzeminer.com"><img src="https://katzeminer.com/img/github/banner.gif" alt="KatzeMiner: three miner cats at a mining rig" width="100%"></a>
 </p>
 
-<p align="center"><b>Crypto miner. Simple to start.</b><br>
-Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
+<p align="center"><b>Mines Pearl on your graphics card. Easy to start.</b><br>
+One flag tunes your card. It can share the GPU with your AI apps. The fee is 1&nbsp;%.</p>
 
 <p align="center">
   <a href="https://github.com/katzeminer/katzeminer/releases/latest"><img src="https://img.shields.io/github/v/release/katzeminer/katzeminer?include_prereleases&style=flat-square&label=release&labelColor=08102B&color=FCBB23" alt="Latest release"></a>
@@ -290,18 +290,18 @@ Then a level, how deep the tuning goes:
 
 | Level | |
 |---|---|
-| `:safe` | gentle, basic settings only |
+| `:safe` | light touch |
 | `:normal` | **default**, fine for most cards |
-| `:pro` | pushed further, for good chips |
-| `:extreme` | to the edge, for the best chips |
+| `:pro` | further, for good cards |
+| `:extreme` | as far as it goes |
 
-Like `--oc-profile balanced` (24/7) or `--oc-profile power:pro`. Use `:pro` and `:extreme` only while watching the rig — an unstable card steps down a level by itself. [Details](https://katzeminer.com/docs/overclocking.html)
+Example: `--oc-profile power:pro`. If a card gets unstable, the miner steps it down by itself. Use `:pro` and `:extreme` on a rig you watch. [Details](https://katzeminer.com/docs/overclocking.html)
 
 </div>
 
 <h2 align="center"><img src="https://katzeminer.com/img/github/download.gif" alt="The fun cat slams a big MINE button" width="120"><br>Download</h2>
 
-<p align="center"><a href="https://github.com/katzeminer/katzeminer/releases/latest"><b>Latest release</b></a> · beta · <a href="https://katzeminer.com/docs/quickstart.html">five-minute quick start</a></p>
+<p align="center"><a href="https://github.com/katzeminer/katzeminer/releases/latest"><b>Latest release</b></a> · beta · <a href="https://katzeminer.com/docs/quickstart.html">quick start</a></p>
 
 <details open>
 <summary><b>Linux</b></summary>
@@ -309,7 +309,7 @@ Like `--oc-profile balanced` (24/7) or `--oc-profile power:pro`. Use `:pro` and 
 ```sh
 tar xf katzeminer-*-linux-x86_64.tar.gz && cd katzeminer
 ./katzeminer -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1
-# With built-in 24/7 overclocking (needs sudo):
+# With tuning (needs sudo):
 sudo ./katzeminer -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WALLET -w rig1 --oc-profile balanced
 ```
 
@@ -321,7 +321,7 @@ sudo ./katzeminer -a pearl -o stratum+ssl://prl.kryptex.network:8048 -u YOUR_WAL
 
 1. Unzip. Open `pearl\start-pearl-kryptex.bat` in Notepad.
 2. Set `WALLET=` and `WORKER=`. Save.
-3. Double-click it (Run as administrator for overclocking).
+3. Double-click it. For tuning, run it as administrator.
 
 [Windows guide](https://katzeminer.com/docs/install-windows.html)
 </details>
@@ -356,6 +356,6 @@ Replace `YOUR_WALLET` with your address. [Verify downloads](https://katzeminer.c
 
 ## Community
 
-[katzeminer.com](https://katzeminer.com) · [Discord](https://discord.gg/jQCkXNqNUA) · [Telegram](https://t.me/katzeminer_chat) · Contact: [miner@katze.team](mailto:miner@katze.team), Telegram [@katzeminer](https://t.me/katzeminer) · Bugs and questions: [Issues](https://github.com/katzeminer/katzeminer/issues) (include version, OS, driver, card and log lines; remove wallets and tokens)
+[katzeminer.com](https://katzeminer.com) · [Discord](https://discord.gg/jQCkXNqNUA) · [Telegram](https://t.me/katzeminer_chat) · Contact: [miner@katze.team](mailto:miner@katze.team), Telegram [@katzeminer](https://t.me/katzeminer) · Bugs: [Issues](https://github.com/katzeminer/katzeminer/issues)
 
 <p align="center"><sub>Mining costs electricity. We promise cats, not profit.</sub></p>

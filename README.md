@@ -104,14 +104,14 @@ One flag tunes your card. It can share the GPU with your AI apps. The fee is 1&n
 <tr><th colspan="7" align="left">RTX 5070 Ti · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
 <tr><td>Power</td><td align="right"><b>237</b></td><td align="right">300 W</td><td align="right">+500 curve @​≤3300</td><td align="right">7001</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5070-ti.power">details</a></td></tr>
-<tr><td>Balanced</td><td align="right"><b>215</b></td><td align="right">198 W</td><td align="right">+460 curve</td><td align="right">405</td><td align="right">−40 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5070-ti.balanced">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>214</b></td><td align="right">189 W</td><td align="right">+560 curve @​≤2970</td><td align="right">405</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5070-ti.balanced">details</a></td></tr>
 <tr><td>Eco</td><td align="right"><b>197</b></td><td align="right">147 W</td><td align="right">+460 curve</td><td align="right">405</td><td align="right">−40 mV</td><td><a href="https://katzeminer.com/#bench=rtx-5070-ti.eco">details</a></td></tr>
 </table>
 
 <details>
 <summary><b>⚙ Settings and miner options · RTX 5070 Ti</b></summary>
 
-<table><tr><th width="22%"></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5070-ti.power.record">Power</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5070-ti.balanced.record">Balanced</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5070-ti.eco.record">Eco</a></th></tr><tr><td>TH/s</td><td align="center"><b>237</b></td><td align="center"><b>215</b></td><td align="center"><b>197</b></td></tr><tr><td>Board power</td><td align="center">300 W</td><td align="center">198 W</td><td align="center">147 W</td></tr><tr><td>Efficiency</td><td align="center">0.79 TH/W</td><td align="center">1.09 TH/W</td><td align="center">1.34 TH/W</td></tr><tr><td>Source</td><td align="center">Record run</td><td align="center">Record run</td><td align="center">Record run</td></tr><tr><td>Power limit</td><td align="center">300 W</td><td align="center">250 W</td><td align="center">250 W</td></tr><tr><td>Core lock</td><td align="center">210–3300 MHz<br>boost ceiling</td><td align="center">—</td><td align="center">—</td></tr><tr><td>V/F curve</td><td align="center">20–94 +500<br>95–99 +400<br>100–126 −500</td><td align="center">20–78 +460<br>79–126 −500</td><td align="center">20–66 +460<br>67–126 −500</td></tr><tr><td>Memory</td><td align="center">lock 7001 MHz</td><td align="center">lock 405 MHz</td><td align="center">lock 405 MHz</td></tr><tr><td>Core voltage</td><td align="center">—</td><td align="center">−40 mV</td><td align="center">−40 mV</td></tr><tr><td>Not set by the miner</td><td align="center">—</td><td align="center">the voltage offset applied under load (the miner sets it at start)</td><td align="center">the voltage offset applied under load (the miner sets it at start)</td></tr></table>
+<table><tr><th width="22%"></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5070-ti.power.record">Power</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5070-ti.balanced.extreme">Balanced</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5070-ti.eco.record">Eco</a></th></tr><tr><td>TH/s</td><td align="center"><b>237</b></td><td align="center"><b>214</b></td><td align="center"><b>197</b></td></tr><tr><td>Board power</td><td align="center">300 W</td><td align="center">189 W</td><td align="center">147 W</td></tr><tr><td>Efficiency</td><td align="center">0.79 TH/W</td><td align="center">1.13 TH/W</td><td align="center">1.34 TH/W</td></tr><tr><td>Source</td><td align="center">Record run</td><td align="center"><code>balanced:extreme</code></td><td align="center">Record run</td></tr><tr><td>Power limit</td><td align="center">300 W</td><td align="center">250 W</td><td align="center">250 W</td></tr><tr><td>Core lock</td><td align="center">210–3300 MHz<br>boost ceiling</td><td align="center">210–2970 MHz<br>boost ceiling</td><td align="center">—</td></tr><tr><td>V/F curve</td><td align="center">20–94 +500<br>95–99 +400<br>100–126 −500</td><td align="center">20–77 +560<br>78–126 −500</td><td align="center">20–66 +460<br>67–126 −500</td></tr><tr><td>Memory</td><td align="center">lock 7001 MHz</td><td align="center">lock 405 MHz</td><td align="center">lock 405 MHz</td></tr><tr><td>Core voltage</td><td align="center">—</td><td align="center">—</td><td align="center">−40 mV</td></tr><tr><td>Not set by the miner</td><td align="center">—</td><td align="center">—</td><td align="center">the voltage offset applied under load (the miner sets it at start)</td></tr></table>
 
 <b>Power</b>
 
@@ -122,7 +122,11 @@ One flag tunes your card. It can share the GPU with your AI apps. The fee is 1&n
 <b>Balanced</b>
 
 ```
---pl 250 --vf-points 20-78:+460/79-126:-500 --lock-mem 405 --vddc-offset=-40 --gpu-kernel perf-12
+--oc-profile balanced:extreme
+```
+
+```
+--pl 250 --lock-core 210:2970 --lock-core-mode 1 --vf-points 20-77:+560/78-126:-500 --lock-mem 405 --gpu-kernel perf-12
 ```
 
 <b>Eco</b>
@@ -137,14 +141,14 @@ One flag tunes your card. It can share the GPU with your AI apps. The fee is 1&n
 <tr><th colspan="7" align="left">RTX 5060 Ti · Tuned</th></tr>
 <tr><th>Mode</th><th>TH/s</th><th>Power</th><th>Core</th><th>Mem</th><th>Volt</th><th>⚙</th></tr>
 <tr><td>Power</td><td align="right"><b>123</b></td><td align="right">180 W</td><td align="right">+550 curve</td><td align="right">stock</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.power">details</a></td></tr>
-<tr><td>Balanced</td><td align="right"><b>119</b></td><td align="right">139 W</td><td align="right">+625 curve @​≤3210</td><td align="right">7001</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced">details</a></td></tr>
-<tr><td>Eco</td><td align="right"><b>109</b></td><td align="right">101 W</td><td align="right">+635 curve @​≤2940</td><td align="right">810</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco">details</a></td></tr>
+<tr><td>Balanced</td><td align="right"><b>119</b></td><td align="right">132 W</td><td align="right">+610 curve @​≤3195</td><td align="right">7001</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced">details</a></td></tr>
+<tr><td>Eco</td><td align="right"><b>108</b></td><td align="right">91 W</td><td align="right">+600 curve @​≤2910</td><td align="right">810</td><td align="right">—</td><td><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco">details</a></td></tr>
 </table>
 
 <details>
 <summary><b>⚙ Settings and miner options · RTX 5060 Ti</b></summary>
 
-<table><tr><th width="22%"></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.power.extreme">Power</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced.record">Balanced</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco.record">Eco</a></th></tr><tr><td>TH/s</td><td align="center"><b>123</b></td><td align="center"><b>119</b></td><td align="center"><b>109</b></td></tr><tr><td>Board power</td><td align="center">180 W</td><td align="center">139 W</td><td align="center">101 W</td></tr><tr><td>Efficiency</td><td align="center">0.68 TH/W</td><td align="center">0.86 TH/W</td><td align="center">1.08 TH/W</td></tr><tr><td>Source</td><td align="center"><code>power:extreme</code></td><td align="center">Record run</td><td align="center">Record run</td></tr><tr><td>Power limit</td><td align="center">180 W</td><td align="center">180 W</td><td align="center">180 W</td></tr><tr><td>Core lock</td><td align="center">—</td><td align="center">210–3210 MHz<br>boost ceiling</td><td align="center">210–2940 MHz<br>boost ceiling</td></tr><tr><td>V/F curve</td><td align="center">45–98 +550</td><td align="center">20–92 +625<br>93–126 −500</td><td align="center">20–84 +635<br>85–126 −600</td></tr><tr><td>Memory</td><td align="center">stock</td><td align="center">lock 7001 MHz</td><td align="center">lock 810 MHz</td></tr><tr><td>Core voltage</td><td align="center">—</td><td align="center">—</td><td align="center">—</td></tr></table>
+<table><tr><th width="22%"></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.power.extreme">Power</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.balanced.extreme">Balanced</a></th><th width="26%"><a href="https://katzeminer.com/#bench=rtx-5060-ti.eco.extreme">Eco</a></th></tr><tr><td>TH/s</td><td align="center"><b>123</b></td><td align="center"><b>119</b></td><td align="center"><b>108</b></td></tr><tr><td>Board power</td><td align="center">180 W</td><td align="center">132 W</td><td align="center">91 W</td></tr><tr><td>Efficiency</td><td align="center">0.68 TH/W</td><td align="center">0.90 TH/W</td><td align="center">1.19 TH/W</td></tr><tr><td>Source</td><td align="center"><code>power:extreme</code></td><td align="center"><code>balanced:extreme</code></td><td align="center"><code>eco:extreme</code></td></tr><tr><td>Power limit</td><td align="center">180 W</td><td align="center">180 W</td><td align="center">180 W</td></tr><tr><td>Core lock</td><td align="center">—</td><td align="center">210–3195 MHz<br>boost ceiling</td><td align="center">210–2910 MHz<br>boost ceiling</td></tr><tr><td>V/F curve</td><td align="center">45–98 +550</td><td align="center">20–92 +610<br>93–126 −500</td><td align="center">20–85 +600<br>86–126 −600</td></tr><tr><td>Memory</td><td align="center">stock</td><td align="center">lock 7001 MHz</td><td align="center">lock 810 MHz</td></tr><tr><td>Core voltage</td><td align="center">—</td><td align="center">—</td><td align="center">—</td></tr></table>
 
 <b>Power</b>
 
@@ -159,13 +163,21 @@ One flag tunes your card. It can share the GPU with your AI apps. The fee is 1&n
 <b>Balanced</b>
 
 ```
---pl 180 --lock-core 210:3210 --lock-core-mode 1 --vf-points 20-92:+625/93-126:-500 --lock-mem 7001 --gpu-kernel perf-12
+--oc-profile balanced:extreme
+```
+
+```
+--pl 180 --lock-core 210:3195 --lock-core-mode 1 --vf-points 20-92:+610/93-126:-500 --lock-mem 7001 --gpu-kernel perf-12
 ```
 
 <b>Eco</b>
 
 ```
---pl 180 --lock-core 210:2940 --lock-core-mode 1 --vf-points 20-84:+635/85-126:-600 --lock-mem 810 --gpu-kernel perf-12
+--oc-profile eco:extreme
+```
+
+```
+--pl 180 --lock-core 210:2910 --lock-core-mode 1 --vf-points 20-85:+600/86-126:-600 --lock-mem 810 --gpu-kernel perf-12
 ```
 
 </details>
